@@ -1,32 +1,10 @@
 {
   "source": "https://rabka.pl/kalendarz-wydarzen/",
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-11-30",
   "events": [
     {
       "id": "auto-1",
-      "title": "XXXVII UROCZYSTA Sesja Rady Miejskiej w Rabce-Zdroju",
-      "category": "samorzad",
-      "start": "2026-11-25",
-      "end": "2026-11-25",
-      "time": "",
-      "location": "",
-      "url": "https://rabka.pl/kalendarz-wydarzen/",
-      "desc": "Przewodniczący Rady Miejskiej w Rabce-Zdroju informuje, że 25.11.2026 r. (środa) o godz. 16:00 w Urzędzie Miejskim w Rabce-Zdroju przy ul. Parkowej 2 (sala obrad) odbędzie się XXXVII UROCZYSTA Sesja Rady Miejskiej w Rabce-Zdroju PORZĄDEK OBRAD XXXVII uroczystej sesji Rady Miejskiej – 25.11.2026 r. 1. Otwarcie XXXVII uroczystej Sesji IX Kadencji Rady Miejskiej w Rabce-Zdroju. 2. Wystąpienie zaprosz"
-    },
-    {
-      "id": "auto-2",
-      "title": "\"Świat Piotra\". Wystawa malarstwa i rzeźby Piotra Piotrowskiego w Rabce-Zdroju",
-      "category": "samorzad",
-      "start": "2026-11-27",
-      "end": "2026-11-27",
-      "time": "",
-      "location": "",
-      "url": "https://rabka.pl/kalendarz-wydarzen/",
-      "desc": "Muzeum im. Władysława Orkana oraz Urząd Miejski w Rabce-Zdroju zapraszają na wystawę „Świat Piotra. Malarstwo i rzeźba Piotra Piotrowskiego”, poświęconą twórczości artysty od ponad pół wieku związanego z Rabką-Zdrojem i jej środowiskiem kulturalnym. Uroczysty wernisaż odbędzie się 27 listopada 2026 roku o godzinie 15:00 w Galerii „Pod Aniołem” przy ul. Parkowej 5 w Rabce-Zdroju. Ekspozycję będzie "
-    },
-    {
-      "id": "auto-3",
-      "title": "Mikołajki z prawdziwymi reniferami w Rabce-Zdroju. Świąteczna atrakcja dla najmłodszych",
+      "title": "Mikołajki z prawdziwymi reniferami w Rabce-Zdroju. Świąteczna atrakcja dla najmłodszych. Wstęp wolny!",
       "category": "sport",
       "start": "2026-12-03",
       "end": "2026-12-03",
@@ -36,7 +14,7 @@
       "desc": "Prawdziwe renifery, spotkanie ze św. Mikołajem, jego pomocnikami – elfami, pamiątkowe zdjęcia i słodkie upominki dla każdego dziecka. Już 3 grudnia 2026 roku rabczański amfiteatr zamieni się w wyjątkową świąteczną krainę. Organizatorzy zapraszają najmłodszych mieszkańców Rabki-Zdroju na niezwykłe Mikołajki z reniferami. W czwartek, 3 grudnia, w amfiteatrze w Rabce-Zdroju odbędzie się wydarzenie po"
     },
     {
-      "id": "auto-4",
+      "id": "auto-2",
       "title": "Mikołajkowy Turniej Szachowy",
       "category": "sport",
       "start": "2026-12-06",
@@ -47,7 +25,7 @@
       "desc": "Burmistrz Rabki-Zdroju, Centrum Kultury, Sportu i Promocji w Rabce-Zdroju serdecznie zapraszają na Mikołajkowy Turniej Szachowy, który zostanie rozegrany 6 grudnia 2026r. /niedziela/ o godz. 10.00 w Galerii „Pod Aniołem” ul. Parkowa 5. Warunki uczestnictwa: - dzieci z przedszkoli i szkół podstawowych z Gminy Rabka-Zdrój Zapisy, szczegółowe informacje: - termin zgłoszenia zawodników upływa dnia 02."
     },
     {
-      "id": "auto-5",
+      "id": "auto-3",
       "title": "Wspólne dekorowanie sołeckiej choinki w Chabówce. Świąteczne atrakcje i uroczystość z okazji 100-lecia OSP",
       "category": "sport",
       "start": "2026-12-12",
@@ -58,7 +36,7 @@
       "desc": "Chabówka przygotowuje się do wyjątkowego, przedświątecznego spotkania, które połączy mieszkańców we wspólnym dekorowaniu sołeckiej choinki. W sobotę, 12 grudnia 2026 roku, o godzinie 14.00 na placu obok remizy Ochotniczej Straży Pożarnej odbędzie się wydarzenie pełne świątecznej atmosfery, atrakcji dla dzieci i dorosłych oraz wspólnej zabawy. Szczególnym punktem programu będzie uroczyste poświęcen"
     },
     {
-      "id": "auto-6",
+      "id": "auto-4",
       "title": "Perły Małopolski powracają do Rabki-Zdroju! 13 grudnia wielki finał sezonu biegowego w Gorcach",
       "category": "sport",
       "start": "2026-12-13",
@@ -66,7 +44,29 @@
       "time": "",
       "location": "",
       "url": "https://rabka.pl/kalendarz-wydarzen/",
-      "desc": "Rabka-Zdrój ponownie stanie się areną sportowych emocji. W niedzielę, 13 grudnia 2026 roku, odbędzie się finałowa odsłona XIV edycji popularnego cyklu biegów górskich „Perły Małopolski”. Na zawodników czekają trzy malownicze, ale wymagające trasy prowadzące przez gorczańskie szlaki, a na najmłodszych – specjalne biegi „Perełki Małopolski”. Centrum wydarzenia będzie rabczański amfite"
+      "desc": "Rabka-Zdrój ponownie stanie się areną sportowych emocji. W niedzielę, 13 grudnia 2026 roku, odbędzie się finałowa odsłona XIV edycji popularnego cyklu biegów górskich „Perły Małopolski”. Na zawodników czekają trzy malownicze, ale wymagające trasy prowadzące przez gorczańskie szlaki, a na najmłodszych – specjalne biegi „Perełki Małopolski”. Centrum wydarzenia będzie rabczański amfiteatr przy ul. Ch"
+    },
+    {
+      "id": "auto-5",
+      "title": "SEN O JEROZOLIMIE E.E. Schmitta w cyklu  MIĘDZY SŁOWAMI - RABKA",
+      "category": "historia",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "time": "",
+      "location": "",
+      "url": "https://rabka.pl/kalendarz-wydarzen/",
+      "desc": "FUNDACJA KINEMATOGRAF serdecznie zaprasza na spotkanie czytelnicze w cyklu MIĘDZY SŁOWAMI – RABKA, które odbędzie się we wtorek, 15 GRUDNIA 2026 o godz. 17.30 , w księgarni MIĘDZY SŁOWAMI, ul. Orkana 37 w Rabce. W atmosferze nadchodzących świąt porozmawiamy o książce Erica Emmanuela Schmitta „Sen o Jerozolimie”. Po co jechać do Jerozolimy? Dopiero podróż daje odpowiedź. To niezwykle osobisty i ref"
+    },
+    {
+      "id": "auto-6",
+      "title": "Seniorzy z całej Polski ponownie spotkają się w Rabce-Zdroju. XIV Ogólnopolska Zimowa Senioriada na Podhalu",
+      "category": "sport",
+      "start": "2027-03-02",
+      "end": "2027-03-02",
+      "time": "",
+      "location": "",
+      "url": "https://rabka.pl/kalendarz-wydarzen/",
+      "desc": "Rabka-Zdrój po raz kolejny stanie się areną sportowej rywalizacji seniorów z całej Polski. W dniach 1–2 marca 2027 roku w uzdrowisku odbędzie się XIV Ogólnopolska Zimowa Senioriada na Podhalu. Organizatorem wydarzenia jest Stowarzyszenie Rabczański Uniwersytet Trzeciego Wieku. Na uczestników czeka bogaty program konkurencji sportowych, rekreacyjnych oraz wydarzeń integracyjnych. Nie"
     }
   ]
 }
