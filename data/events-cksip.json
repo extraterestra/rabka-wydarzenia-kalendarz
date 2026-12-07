@@ -1,9 +1,20 @@
 {
   "source": "https://centrum-kultury.rabka.pl/kalendarz",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-07",
   "events": [
     {
       "id": "cksip-blog-1",
+      "title": "Niedzielne przedpołudnie",
+      "category": "samorzad",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "time": "",
+      "location": "",
+      "url": "https://centrum-kultury.rabka.pl/blog",
+      "desc": "roku w Galerii „Pod Aniołem” w Rabce-Zdroju upłynęło pod znakiem szachowych zmagań. Dzieci z przedszkoli i szkół podstawowych z terenu gminy Rabka-Zdrój uczestniczyły w Mikołajkowym Turnieju Szachowym, zorganizowanym przez Burmistrza Rabki-Zdroju oraz Centrum Kultury, Sportu i Promocji w Rabce-Zdroju. Przy szachownicach nie zabrakło sportowych emocji, koncentracji, przemyślanych strategii i rywali"
+    },
+    {
+      "id": "cksip-blog-2",
       "title": "Jak przez dziesięciolecia zmieniły się rabczańskie wille, Park Zdrojowy, dworzec, ulica Orkana czy centrum uzdrowiska? W piątek",
       "category": "dzieci",
       "start": "2026-09-05",
@@ -14,7 +25,7 @@
       "desc": "w Galerii Pod Aniołem odbył się wernisaż wystawy \"Rabka - Ślady Czasy\", zestawiającej archiwalne fotografie ze zbiorów Piotra Kuczaja ze współczesnymi zdjęciami jego autorstwa. Czytaj więcej 07.09.2026 Ponad 850 górników i ich rodzin na szlakach Gorców. 33. Rajd Górski Górników zakończył się w Rabce-Zdroju Górskie szlaki, dobra zabawa, muzyka, regionalne jedzenie i przede wszystkim integracja cały"
     },
     {
-      "id": "cksip-blog-2",
+      "id": "cksip-blog-3",
       "title": "Rabczański Amfiteatr w niedzielny wieczór wypełnił się śmiechem.",
       "category": "rozrywka",
       "start": "2026-08-23",
@@ -22,7 +33,7 @@
       "time": "",
       "location": "",
       "url": "https://centrum-kultury.rabka.pl/blog",
-      "desc": "na jego scenie wystąpił Kabaret Skeczów Męczących, który przyjechał do Rabki-Zdroju z jubileuszowym programem „Jeszcze nigdy nie było tak dobrze”. Było głośno, bezpośrednio i momentami bardzo dosadnie – dokładnie tak, jak publiczność mogła się spodziewać po KSM. Czytaj więcej 23.08.2026 Rabka stanęła na szczudłach! Wielki finał lata ze sztuką uliczną przyciągnął tłumy Rabka-Zdrój na kilka godzin z"
+      "desc": "na jego scenie wystąpił Kabaret Skeczów Męczących, który przyjechał do Rabki-Zdroju z jubileuszowym programem „Jeszcze nigdy nie było tak dobrze”. Było głośno, bezpośrednio i momentami bardzo dosadnie – dokładnie tak, jak publiczność mogła się spodziewać po KSM. Czytaj więcej Strona 1 z 40 ‹ poprzednie | 1 2 3 4 5 ... | następne › nasi partnerzy Amfiteatr Biuro CKSiP Rabka - Zdrój ul. Chopina 17"
     }
   ]
 }

@@ -7,40 +7,23 @@ X-WR-CALNAME:Kalendarz Wydarzeń — Rabka-Zdrój
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
 UID:auto-1@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Mikołajki z prawdziwymi reniferami w Rabce-Zdroju. Świąteczna atr
- akcja dla najmłodszych. Wstęp wolny!
-DESCRIPTION:Data: 2026-12-03 | Prawdziwe renifery\, spotkanie ze św. Miko
- łajem\, jego pomocnikami – elfami\, pamiątkowe zdjęcia i słodkie upomink
- i dla każdego dziecka. Już 3 grudnia 2026 roku rabczański amfiteatr zami
- eni się w wyjątkową świąteczną krainę. Organizatorzy zapraszają najmłods
- zych mieszkańców Rabki-Zdroju na niezwykłe Mikołajki z reniferami. W czw
- artek\, 3 grudnia\, w amfiteatrze w Rabce-Zdroju odbędzie się wydarzenie
-  po | Źródło: https://rabka.pl/kalendarz-wydarzen/
+DTSTAMP:20261207T174904Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:XXXIX Sesja Rady Miejskiej w Rabce-Zdroju
+DESCRIPTION:Data: 2026-12-09 | Przewodniczący Rady Miejskiej w Rabce - Zd
+ roju informuje\, że 09.12.2026 r. (środa)  o godz. 15:00 w Urzędzie Miej
+ skim w Rabce-Zdroju przy ul. Parkowej 2 (sala obrad) odbędzie się XXXIX 
+ Sesja Rady Miejskiej w Rabce-Zdroju PORZĄDEK OBRAD XXXIX sesji Rady Miej
+ skiej – 09.12.2026 r. 1.    Otwarcie XXXIX Sesji IX Kadencji Rady Miejsk
+ iej w Rabce-Zdroju. 2.    Sprawozdanie Burmistrza Rabki – Zdroju z dzia 
+ | Źródło: https://rabka.pl/kalendarz-wydarzen/
 URL:https://rabka.pl/kalendarz-wydarzen/
-CATEGORIES:Sport
+CATEGORIES:Samorząd
 END:VEVENT
 BEGIN:VEVENT
 UID:auto-2@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Mikołajkowy Turniej Szachowy
-DESCRIPTION:Data: 2026-12-06 | Burmistrz Rabki-Zdroju\, Centrum Kultury\,
-  Sportu i Promocji w Rabce-Zdroju serdecznie zapraszają na Mikołajkowy T
- urniej Szachowy\, który zostanie rozegrany 6 grudnia 2026r. /niedziela/ 
- o godz. 10.00 w Galerii „Pod Aniołem” ul. Parkowa 5. Warunki uczestnictw
- a: - dzieci z przedszkoli i szkół podstawowych z Gminy Rabka-Zdrój Zapis
- y\, szczegółowe informacje: - termin zgłoszenia zawodników upływa dnia 0
- 2. | Źródło: https://rabka.pl/kalendarz-wydarzen/
-URL:https://rabka.pl/kalendarz-wydarzen/
-CATEGORIES:Sport
-END:VEVENT
-BEGIN:VEVENT
-UID:auto-3@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
+DTSTAMP:20261207T174904Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Wspólne dekorowanie sołeckiej choinki w Chabówce. Świąteczne atra
@@ -56,8 +39,24 @@ URL:https://rabka.pl/kalendarz-wydarzen/
 CATEGORIES:Sport
 END:VEVENT
 BEGIN:VEVENT
+UID:auto-3@rabka-wydarzenia-kalendarz
+DTSTAMP:20261207T174904Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:NASZA REWOLUCJA – dostępne seanse w Kinie Śnieżka
+DESCRIPTION:Data: 2026-12-12 | Fundacja Kinematograf i Kino Śnieżka zapra
+ szają na dostępne  pokazy filmu „Nasza rewolucja” (pol. 2026): •    12 g
+ rudnia (sobota) godz. 16.30 i •    14 grudnia (poniedziałek) godz. 10:30
+ . Film „Nasza rewolucja” to film o wielkiej miłości. On – żywiołowy\, gł
+ ośny\, charyzmatyczny. Ona – odważna\, delikatna\, pełna ciepła. Bezgran
+ icznie w sobie zakochani i przekonani\, że razem mogą zmieniać świat – J
+ ace | Źródło: https://rabka.pl/kalendarz-wydarzen/
+URL:https://rabka.pl/kalendarz-wydarzen/
+CATEGORIES:Sport
+END:VEVENT
+BEGIN:VEVENT
 UID:auto-4@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
+DTSTAMP:20261207T174904Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Perły Małopolski powracają do Rabki-Zdroju! 13 grudnia wielki fin
@@ -74,7 +73,7 @@ CATEGORIES:Sport
 END:VEVENT
 BEGIN:VEVENT
 UID:auto-5@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
+DTSTAMP:20261207T174904Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:SEN O JEROZOLIMIE E.E. Schmitta w cyklu  MIĘDZY SŁOWAMI - RABKA
@@ -90,7 +89,24 @@ CATEGORIES:Historia i tradycja
 END:VEVENT
 BEGIN:VEVENT
 UID:auto-6@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
+DTSTAMP:20261207T174904Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Wierzenia i zwyczaje Bożego Narodzenia - spotkanie z tradycją i k
+ ulturą
+DESCRIPTION:Data: 2026-12-16 | Jak dawniej obchodzono Boże Narodzenie? Ja
+ kie wierzenia\, obrzędy i zwyczaje towarzyszyły temu wyjątkowemu czasowi
+ ? O ich znaczeniu i bogactwie opowie nasz gość - dr Dorota Majerczyk\, e
+ tnografka i badaczka kultury ludowej\, od lat zaangażowana w ochronę i p
+ opularyzację dziedzictwa regionalnego. Jest założycielką Stowarzyszenia 
+ Miłośników Kultury Ludowej w Chabówce oraz twórczynią zespołu regionalne
+ g | Źródło: https://rabka.pl/kalendarz-wydarzen/
+URL:https://rabka.pl/kalendarz-wydarzen/
+CATEGORIES:Historia i tradycja
+END:VEVENT
+BEGIN:VEVENT
+UID:auto-7@rabka-wydarzenia-kalendarz
+DTSTAMP:20261207T174904Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Seniorzy z całej Polski ponownie spotkają się w Rabce-Zdroju. XIV
@@ -107,7 +123,23 @@ CATEGORIES:Sport
 END:VEVENT
 BEGIN:VEVENT
 UID:cksip-blog-1@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
+DTSTAMP:20261207T174904Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Niedzielne przedpołudnie
+DESCRIPTION:Data: 2026-12-06 | roku w Galerii „Pod Aniołem” w Rabce-Zdroj
+ u upłynęło pod znakiem szachowych zmagań. Dzieci z przedszkoli i szkół p
+ odstawowych z terenu gminy Rabka-Zdrój uczestniczyły w Mikołajkowym Turn
+ ieju Szachowym\, zorganizowanym przez Burmistrza Rabki-Zdroju oraz Centr
+ um Kultury\, Sportu i Promocji w Rabce-Zdroju. Przy szachownicach nie za
+ brakło sportowych emocji\, koncentracji\, przemyślanych strategii i rywa
+ li | Źródło: https://centrum-kultury.rabka.pl/blog
+URL:https://centrum-kultury.rabka.pl/blog
+CATEGORIES:Samorząd
+END:VEVENT
+BEGIN:VEVENT
+UID:cksip-blog-2@rabka-wydarzenia-kalendarz
+DTSTAMP:20261207T174904Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Jak przez dziesięciolecia zmieniły się rabczańskie wille\, Park Z
@@ -123,8 +155,8 @@ URL:https://centrum-kultury.rabka.pl/blog
 CATEGORIES:Dzieci i rodzina
 END:VEVENT
 BEGIN:VEVENT
-UID:cksip-blog-2@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
+UID:cksip-blog-3@rabka-wydarzenia-kalendarz
+DTSTAMP:20261207T174904Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Rabczański Amfiteatr w niedzielny wieczór wypełnił się śmiechem.
@@ -132,85 +164,15 @@ DESCRIPTION:Data: 2026-08-23 | na jego scenie wystąpił Kabaret Skeczów Mę
  czących\, który przyjechał do Rabki-Zdroju z jubileuszowym programem „Je
  szcze nigdy nie było tak dobrze”. Było głośno\, bezpośrednio i momentami
   bardzo dosadnie – dokładnie tak\, jak publiczność mogła się spodziewać 
- po KSM. Czytaj więcej 23.08.2026 Rabka stanęła na szczudłach! Wielki fin
- ał lata ze sztuką uliczną przyciągnął tłumy Rabka-Zdrój na kilka godzin 
- z | Źródło: https://centrum-kultury.rabka.pl/blog
+ po KSM. Czytaj więcej Strona 1 z 40 ‹ poprzednie | 1 2 3 4 5 ... | nastę
+ pne › nasi partnerzy Amfiteatr Biuro CKSiP Rabka - Zdrój ul. Chopina 17 
+ | Źródło: https://centrum-kultury.rabka.pl/blog
 URL:https://centrum-kultury.rabka.pl/blog
 CATEGORIES:Rozrywka
 END:VEVENT
 BEGIN:VEVENT
-UID:rabcio-987428@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Mikołajki w Teatrze Lalek Rabcio: Będzie śnieg
-LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
-DESCRIPTION:Data: 2026-12-02 | Godzina: 09:00 | Spektakl Teatru Lalek Rab
- cio. | Źródło: https://www.bilety24.pl/teatr/1568-mikolajki-w-teatrze-la
- lek-rabcio-bedzie-snieg-138561?id=987428
-URL:https://www.bilety24.pl/teatr/1568-mikolajki-w-teatrze-lalek-rabcio-b
- edzie-snieg-138561?id=987428
-CATEGORIES:Kultura
-END:VEVENT
-BEGIN:VEVENT
-UID:rabcio-987430@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Alicja w Krainie Czarów
-LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
-DESCRIPTION:Data: 2026-12-03 | Godzina: 09:00 | Spektakl Teatru Lalek Rab
- cio. | Źródło: https://www.bilety24.pl/teatr/1568-alicja-w-krainie-czaro
- w-163746?id=987430
-URL:https://www.bilety24.pl/teatr/1568-alicja-w-krainie-czarow-163746?id=
- 987430
-CATEGORIES:Kultura
-END:VEVENT
-BEGIN:VEVENT
-UID:rabcio-987433@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Alicja w Krainie Czarów
-LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
-DESCRIPTION:Data: 2026-12-04 | Godzina: 11:30 | Spektakl Teatru Lalek Rab
- cio. | Źródło: https://www.bilety24.pl/teatr/1568-alicja-w-krainie-czaro
- w-163746?id=987433
-URL:https://www.bilety24.pl/teatr/1568-alicja-w-krainie-czarow-163746?id=
- 987433
-CATEGORIES:Kultura
-END:VEVENT
-BEGIN:VEVENT
-UID:rabcio-1006286@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Mikołajki w Teatrze Lalek Rabcio: Będzie śnieg
-LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
-DESCRIPTION:Data: 2026-12-05 | Godzina: 11:00 | Spektakl Teatru Lalek Rab
- cio. | Źródło: https://www.bilety24.pl/teatr/1568-mikolajki-w-teatrze-la
- lek-rabcio-bedzie-snieg-138561?id=1006286
-URL:https://www.bilety24.pl/teatr/1568-mikolajki-w-teatrze-lalek-rabcio-b
- edzie-snieg-138561?id=1006286
-CATEGORIES:Kultura
-END:VEVENT
-BEGIN:VEVENT
-UID:rabcio-987435@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Mikołajki w Teatrze Lalek Rabcio: Będzie śnieg
-LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
-DESCRIPTION:Data: 2026-12-07 | Godzina: 09:00 | Spektakl Teatru Lalek Rab
- cio. | Źródło: https://www.bilety24.pl/teatr/1568-mikolajki-w-teatrze-la
- lek-rabcio-bedzie-snieg-138561?id=987435
-URL:https://www.bilety24.pl/teatr/1568-mikolajki-w-teatrze-lalek-rabcio-b
- edzie-snieg-138561?id=987435
-CATEGORIES:Kultura
-END:VEVENT
-BEGIN:VEVENT
 UID:rabcio-987437@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
+DTSTAMP:20261207T174904Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Mikołajki w Teatrze Lalek Rabcio: Będzie śnieg
@@ -223,22 +185,8 @@ URL:https://www.bilety24.pl/teatr/1568-mikolajki-w-teatrze-lalek-rabcio-b
 CATEGORIES:Kultura
 END:VEVENT
 BEGIN:VEVENT
-UID:rabcio-1006294@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Emocje - co to takiego?
-LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
-DESCRIPTION:Data: 2026-12-09 | Godzina: 10:15 | Spektakl Teatru Lalek Rab
- cio. | Źródło: https://www.bilety24.pl/teatr/1568-emocje-co-to-takiego-1
- 36327?id=1006294
-URL:https://www.bilety24.pl/teatr/1568-emocje-co-to-takiego-136327?id=100
- 6294
-CATEGORIES:Kultura
-END:VEVENT
-BEGIN:VEVENT
 UID:rabcio-1006297@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
+DTSTAMP:20261207T174904Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Emocje - co to takiego?
@@ -251,8 +199,87 @@ URL:https://www.bilety24.pl/teatr/1568-emocje-co-to-takiego-136327?id=100
 CATEGORIES:Kultura
 END:VEVENT
 BEGIN:VEVENT
+UID:rabcio-1030016@rabka-wydarzenia-kalendarz
+DTSTAMP:20261207T174904Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Pinokio
+LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
+DESCRIPTION:Data: 2026-12-14 | Godzina: 10:15 | Spektakl Teatru Lalek Rab
+ cio. | Źródło: https://www.bilety24.pl/teatr/1568-pinokio-152738?id=1030
+ 016
+URL:https://www.bilety24.pl/teatr/1568-pinokio-152738?id=1030016
+CATEGORIES:Dzieci i rodzina
+END:VEVENT
+BEGIN:VEVENT
+UID:rabcio-1018272@rabka-wydarzenia-kalendarz
+DTSTAMP:20261207T174904Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Oto Rabcio!
+LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
+DESCRIPTION:Data: 2026-12-15 | Godzina: 10:15 | Spektakl Teatru Lalek Rab
+ cio. | Źródło: https://www.bilety24.pl/teatr/1568-oto-rabcio--120395?id=
+ 1018272
+URL:https://www.bilety24.pl/teatr/1568-oto-rabcio--120395?id=1018272
+CATEGORIES:Kultura
+END:VEVENT
+BEGIN:VEVENT
+UID:rabcio-1021131@rabka-wydarzenia-kalendarz
+DTSTAMP:20261207T174904Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Oto Rabcio!
+LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
+DESCRIPTION:Data: 2026-12-16 | Godzina: 10:15 | Spektakl Teatru Lalek Rab
+ cio. | Źródło: https://www.bilety24.pl/teatr/1568-oto-rabcio--120395?id=
+ 1021131
+URL:https://www.bilety24.pl/teatr/1568-oto-rabcio--120395?id=1021131
+CATEGORIES:Kultura
+END:VEVENT
+BEGIN:VEVENT
+UID:rabcio-1018274@rabka-wydarzenia-kalendarz
+DTSTAMP:20261207T174904Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Trzy świnki
+LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
+DESCRIPTION:Data: 2026-12-17 | Godzina: 10:15 | Spektakl Teatru Lalek Rab
+ cio. | Źródło: https://www.bilety24.pl/teatr/1568-trzy-swinki-128466?id=
+ 1018274
+URL:https://www.bilety24.pl/teatr/1568-trzy-swinki-128466?id=1018274
+CATEGORIES:Kultura
+END:VEVENT
+BEGIN:VEVENT
+UID:rabcio-1006298@rabka-wydarzenia-kalendarz
+DTSTAMP:20261207T174904Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Alicja w Krainie Czarów
+LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
+DESCRIPTION:Data: 2026-12-28 | Godzina: 16:00 | Spektakl Teatru Lalek Rab
+ cio. | Źródło: https://www.bilety24.pl/teatr/1568-alicja-w-krainie-czaro
+ w-163746?id=1006298
+URL:https://www.bilety24.pl/teatr/1568-alicja-w-krainie-czarow-163746?id=
+ 1006298
+CATEGORIES:Kultura
+END:VEVENT
+BEGIN:VEVENT
+UID:rabcio-1006299@rabka-wydarzenia-kalendarz
+DTSTAMP:20261207T174904Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Pinokio
+LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
+DESCRIPTION:Data: 2026-12-29 | Godzina: 16:00 | Spektakl Teatru Lalek Rab
+ cio. | Źródło: https://www.bilety24.pl/teatr/1568-pinokio-152738?id=1006
+ 299
+URL:https://www.bilety24.pl/teatr/1568-pinokio-152738?id=1006299
+CATEGORIES:Dzieci i rodzina
+END:VEVENT
+BEGIN:VEVENT
 UID:manual-1@rabka-wydarzenia-kalendarz
-DTSTAMP:20261130T174216Z
+DTSTAMP:20261207T174904Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:Przykładowe wydarzenie Fundacji (usuń lub edytuj)

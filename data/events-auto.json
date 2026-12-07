@@ -1,31 +1,20 @@
 {
   "source": "https://rabka.pl/kalendarz-wydarzen/",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-07",
   "events": [
     {
       "id": "auto-1",
-      "title": "Mikołajki z prawdziwymi reniferami w Rabce-Zdroju. Świąteczna atrakcja dla najmłodszych. Wstęp wolny!",
-      "category": "sport",
-      "start": "2026-12-03",
-      "end": "2026-12-03",
+      "title": "XXXIX Sesja Rady Miejskiej w Rabce-Zdroju",
+      "category": "samorzad",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
       "time": "",
       "location": "",
       "url": "https://rabka.pl/kalendarz-wydarzen/",
-      "desc": "Prawdziwe renifery, spotkanie ze św. Mikołajem, jego pomocnikami – elfami, pamiątkowe zdjęcia i słodkie upominki dla każdego dziecka. Już 3 grudnia 2026 roku rabczański amfiteatr zamieni się w wyjątkową świąteczną krainę. Organizatorzy zapraszają najmłodszych mieszkańców Rabki-Zdroju na niezwykłe Mikołajki z reniferami. W czwartek, 3 grudnia, w amfiteatrze w Rabce-Zdroju odbędzie się wydarzenie po"
+      "desc": "Przewodniczący Rady Miejskiej w Rabce - Zdroju informuje, że 09.12.2026 r. (środa)  o godz. 15:00 w Urzędzie Miejskim w Rabce-Zdroju przy ul. Parkowej 2 (sala obrad) odbędzie się XXXIX Sesja Rady Miejskiej w Rabce-Zdroju PORZĄDEK OBRAD XXXIX sesji Rady Miejskiej – 09.12.2026 r. 1.    Otwarcie XXXIX Sesji IX Kadencji Rady Miejskiej w Rabce-Zdroju. 2.    Sprawozdanie Burmistrza Rabki – Zdroju z dzia"
     },
     {
       "id": "auto-2",
-      "title": "Mikołajkowy Turniej Szachowy",
-      "category": "sport",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "time": "",
-      "location": "",
-      "url": "https://rabka.pl/kalendarz-wydarzen/",
-      "desc": "Burmistrz Rabki-Zdroju, Centrum Kultury, Sportu i Promocji w Rabce-Zdroju serdecznie zapraszają na Mikołajkowy Turniej Szachowy, który zostanie rozegrany 6 grudnia 2026r. /niedziela/ o godz. 10.00 w Galerii „Pod Aniołem” ul. Parkowa 5. Warunki uczestnictwa: - dzieci z przedszkoli i szkół podstawowych z Gminy Rabka-Zdrój Zapisy, szczegółowe informacje: - termin zgłoszenia zawodników upływa dnia 02."
-    },
-    {
-      "id": "auto-3",
       "title": "Wspólne dekorowanie sołeckiej choinki w Chabówce. Świąteczne atrakcje i uroczystość z okazji 100-lecia OSP",
       "category": "sport",
       "start": "2026-12-12",
@@ -34,6 +23,17 @@
       "location": "",
       "url": "https://rabka.pl/kalendarz-wydarzen/",
       "desc": "Chabówka przygotowuje się do wyjątkowego, przedświątecznego spotkania, które połączy mieszkańców we wspólnym dekorowaniu sołeckiej choinki. W sobotę, 12 grudnia 2026 roku, o godzinie 14.00 na placu obok remizy Ochotniczej Straży Pożarnej odbędzie się wydarzenie pełne świątecznej atmosfery, atrakcji dla dzieci i dorosłych oraz wspólnej zabawy. Szczególnym punktem programu będzie uroczyste poświęcen"
+    },
+    {
+      "id": "auto-3",
+      "title": "NASZA REWOLUCJA – dostępne seanse w Kinie Śnieżka",
+      "category": "sport",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time": "",
+      "location": "",
+      "url": "https://rabka.pl/kalendarz-wydarzen/",
+      "desc": "Fundacja Kinematograf i Kino Śnieżka zapraszają na dostępne  pokazy filmu „Nasza rewolucja” (pol. 2026): •    12 grudnia (sobota) godz. 16.30 i •    14 grudnia (poniedziałek) godz. 10:30. Film „Nasza rewolucja” to film o wielkiej miłości. On – żywiołowy, głośny, charyzmatyczny. Ona – odważna, delikatna, pełna ciepła. Bezgranicznie w sobie zakochani i przekonani, że razem mogą zmieniać świat – Jace"
     },
     {
       "id": "auto-4",
@@ -59,6 +59,17 @@
     },
     {
       "id": "auto-6",
+      "title": "Wierzenia i zwyczaje Bożego Narodzenia - spotkanie z tradycją i kulturą",
+      "category": "historia",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "time": "",
+      "location": "",
+      "url": "https://rabka.pl/kalendarz-wydarzen/",
+      "desc": "Jak dawniej obchodzono Boże Narodzenie? Jakie wierzenia, obrzędy i zwyczaje towarzyszyły temu wyjątkowemu czasowi? O ich znaczeniu i bogactwie opowie nasz gość - dr Dorota Majerczyk, etnografka i badaczka kultury ludowej, od lat zaangażowana w ochronę i popularyzację dziedzictwa regionalnego. Jest założycielką Stowarzyszenia Miłośników Kultury Ludowej w Chabówce oraz twórczynią zespołu regionalneg"
+    },
+    {
+      "id": "auto-7",
       "title": "Seniorzy z całej Polski ponownie spotkają się w Rabce-Zdroju. XIV Ogólnopolska Zimowa Senioriada na Podhalu",
       "category": "sport",
       "start": "2027-03-02",
