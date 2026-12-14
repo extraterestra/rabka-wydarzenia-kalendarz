@@ -2,74 +2,8 @@
   "source": "https://teatr.rabcio.pl/repertuar-2025/",
   "ticket_source": "https://www.bilety24.pl/organizator/teatr-lalek-rabcio-1568.html",
   "theatre": "https://teatr.rabcio.pl/",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-14",
   "events": [
-    {
-      "id": "rabcio-987437",
-      "title": "Mikołajki w Teatrze Lalek Rabcio: Będzie śnieg",
-      "category": "kultura",
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "time": "09:00",
-      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
-      "url": "https://www.bilety24.pl/teatr/1568-mikolajki-w-teatrze-lalek-rabcio-bedzie-snieg-138561?id=987437",
-      "desc": "Spektakl Teatru Lalek Rabcio."
-    },
-    {
-      "id": "rabcio-1006297",
-      "title": "Emocje - co to takiego?",
-      "category": "kultura",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "time": "10:15",
-      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
-      "url": "https://www.bilety24.pl/teatr/1568-emocje-co-to-takiego-136327?id=1006297",
-      "desc": "Spektakl Teatru Lalek Rabcio."
-    },
-    {
-      "id": "rabcio-1030016",
-      "title": "Pinokio",
-      "category": "dzieci",
-      "start": "2026-12-14",
-      "end": "2026-12-14",
-      "time": "10:15",
-      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
-      "url": "https://www.bilety24.pl/teatr/1568-pinokio-152738?id=1030016",
-      "desc": "Spektakl Teatru Lalek Rabcio."
-    },
-    {
-      "id": "rabcio-1018272",
-      "title": "Oto Rabcio!",
-      "category": "kultura",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "time": "10:15",
-      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
-      "url": "https://www.bilety24.pl/teatr/1568-oto-rabcio--120395?id=1018272",
-      "desc": "Spektakl Teatru Lalek Rabcio."
-    },
-    {
-      "id": "rabcio-1021131",
-      "title": "Oto Rabcio!",
-      "category": "kultura",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "time": "10:15",
-      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
-      "url": "https://www.bilety24.pl/teatr/1568-oto-rabcio--120395?id=1021131",
-      "desc": "Spektakl Teatru Lalek Rabcio."
-    },
-    {
-      "id": "rabcio-1018274",
-      "title": "Trzy świnki",
-      "category": "kultura",
-      "start": "2026-12-17",
-      "end": "2026-12-17",
-      "time": "10:15",
-      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
-      "url": "https://www.bilety24.pl/teatr/1568-trzy-swinki-128466?id=1018274",
-      "desc": "Spektakl Teatru Lalek Rabcio."
-    },
     {
       "id": "rabcio-1006298",
       "title": "Alicja w Krainie Czarów",
@@ -90,6 +24,72 @@
       "time": "16:00",
       "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
       "url": "https://www.bilety24.pl/teatr/1568-pinokio-152738?id=1006299",
+      "desc": "Spektakl Teatru Lalek Rabcio."
+    },
+    {
+      "id": "rabcio-1006301",
+      "title": "Trzy świnki",
+      "category": "kultura",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "time": "16:00",
+      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
+      "url": "https://www.bilety24.pl/teatr/1568-trzy-swinki-128466?id=1006301",
+      "desc": "Spektakl Teatru Lalek Rabcio."
+    },
+    {
+      "id": "rabcio-1035833",
+      "title": "Alicja w Krainie Czarów - spektakl z audiodeskrypcją",
+      "category": "dzieci",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "time": "10:00",
+      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
+      "url": "https://www.bilety24.pl/teatr/1568-alicja-w-krainie-czarow-spektakl-z-audiodeskrypcja-172717?id=1035833",
+      "desc": "Spektakl Teatru Lalek Rabcio."
+    },
+    {
+      "id": "rabcio-1035834",
+      "title": "Alicja w Krainie Czarów",
+      "category": "kultura",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "time": "10:00",
+      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
+      "url": "https://www.bilety24.pl/teatr/1568-alicja-w-krainie-czarow-163746?id=1035834",
+      "desc": "Spektakl Teatru Lalek Rabcio."
+    },
+    {
+      "id": "rabcio-1035836",
+      "title": "Będzie śnieg",
+      "category": "kultura",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "time": "10:00",
+      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
+      "url": "https://www.bilety24.pl/teatr/1568-bedzie-snieg-138558?id=1035836",
+      "desc": "Spektakl Teatru Lalek Rabcio."
+    },
+    {
+      "id": "rabcio-1035837",
+      "title": "Będzie śnieg",
+      "category": "kultura",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "time": "10:00",
+      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
+      "url": "https://www.bilety24.pl/teatr/1568-bedzie-snieg-138558?id=1035837",
+      "desc": "Spektakl Teatru Lalek Rabcio."
+    },
+    {
+      "id": "rabcio-1035838",
+      "title": "Trzy świnki",
+      "category": "kultura",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "time": "10:00",
+      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
+      "url": "https://www.bilety24.pl/teatr/1568-trzy-swinki-128466?id=1035838",
       "desc": "Spektakl Teatru Lalek Rabcio."
     }
   ]
