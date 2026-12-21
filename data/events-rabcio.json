@@ -2,7 +2,7 @@
   "source": "https://teatr.rabcio.pl/repertuar-2025/",
   "ticket_source": "https://www.bilety24.pl/organizator/teatr-lalek-rabcio-1568.html",
   "theatre": "https://teatr.rabcio.pl/",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-21",
   "events": [
     {
       "id": "rabcio-1006298",
@@ -35,6 +35,17 @@
       "time": "16:00",
       "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
       "url": "https://www.bilety24.pl/teatr/1568-trzy-swinki-128466?id=1006301",
+      "desc": "Spektakl Teatru Lalek Rabcio."
+    },
+    {
+      "id": "rabcio-1037749",
+      "title": "Cnota, miłość i inne kłopoty",
+      "category": "kultura",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "time": "17:00",
+      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
+      "url": "https://www.bilety24.pl/teatr/1568-cnota-milosc-i-inne-klopoty-173018?id=1037749",
       "desc": "Spektakl Teatru Lalek Rabcio."
     },
     {
@@ -79,17 +90,6 @@
       "time": "10:00",
       "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
       "url": "https://www.bilety24.pl/teatr/1568-bedzie-snieg-138558?id=1035837",
-      "desc": "Spektakl Teatru Lalek Rabcio."
-    },
-    {
-      "id": "rabcio-1035838",
-      "title": "Trzy świnki",
-      "category": "kultura",
-      "start": "2027-01-19",
-      "end": "2027-01-19",
-      "time": "10:00",
-      "location": "Teatr Lalek Rabcio, ul. Orkana 3c, Rabka-Zdrój",
-      "url": "https://www.bilety24.pl/teatr/1568-trzy-swinki-128466?id=1035838",
       "desc": "Spektakl Teatru Lalek Rabcio."
     }
   ]

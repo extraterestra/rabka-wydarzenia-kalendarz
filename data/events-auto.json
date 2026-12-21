@@ -1,31 +1,9 @@
 {
   "source": "https://rabka.pl/kalendarz-wydarzen/",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-21",
   "events": [
     {
       "id": "auto-1",
-      "title": "SEN O JEROZOLIMIE E.E. Schmitta w cyklu  MIĘDZY SŁOWAMI - RABKA",
-      "category": "historia",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "time": "",
-      "location": "",
-      "url": "https://rabka.pl/kalendarz-wydarzen/",
-      "desc": "FUNDACJA KINEMATOGRAF serdecznie zaprasza na spotkanie czytelnicze w cyklu MIĘDZY SŁOWAMI – RABKA, które odbędzie się we wtorek, 15 GRUDNIA 2026 o godz. 17.30 , w księgarni MIĘDZY SŁOWAMI, ul. Orkana 37 w Rabce. W atmosferze nadchodzących świąt porozmawiamy o książce Erica Emmanuela Schmitta „Sen o Jerozolimie”. Po co jechać do Jerozolimy? Dopiero podróż daje odpowiedź. To niezwykle osobisty i ref"
-    },
-    {
-      "id": "auto-2",
-      "title": "Wierzenia i zwyczaje Bożego Narodzenia - spotkanie z tradycją i kulturą",
-      "category": "historia",
-      "start": "2026-12-16",
-      "end": "2026-12-16",
-      "time": "",
-      "location": "",
-      "url": "https://rabka.pl/kalendarz-wydarzen/",
-      "desc": "Jak dawniej obchodzono Boże Narodzenie? Jakie wierzenia, obrzędy i zwyczaje towarzyszyły temu wyjątkowemu czasowi? O ich znaczeniu i bogactwie opowie nasz gość - dr Dorota Majerczyk, etnografka i badaczka kultury ludowej, od lat zaangażowana w ochronę i popularyzację dziedzictwa regionalnego. Jest założycielką Stowarzyszenia Miłośników Kultury Ludowej w Chabówce oraz twórczynią zespołu regionalneg"
-    },
-    {
-      "id": "auto-3",
       "title": "XL Sesja Rady Miejskiej w Rabce-Zdroju",
       "category": "samorzad",
       "start": "2026-12-22",
@@ -36,7 +14,18 @@
       "desc": "Przewodniczący Rady Miejskiej w Rabce - Zdroju informuje, że 22.12.2026 r. (wtorek)  o godz. 16:00 w Urzędzie Miejskim w Rabce-Zdroju przy ul. Parkowej 2 (sala obrad) odbędzie się XL Sesja Rady Miejskiej w Rabce-Zdroju PORZĄDEK OBRAD XL sesji Rady Miejskiej – 22.12.2026 r. 1.    Otwarcie XL Sesji IX Kadencji Rady Miejskiej w Rabce-Zdroju. 2.    Sprawozdanie Burmistrza Rabki – Zdroju z działalności"
     },
     {
-      "id": "auto-4",
+      "id": "auto-2",
+      "title": "Żywa Szopka w Rabce-Zdroju. Świąteczne spotkanie i wspólne kolędowanie",
+      "category": "historia",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "",
+      "location": "",
+      "url": "https://rabka.pl/kalendarz-wydarzen/",
+      "desc": "W drugi dzień świąt Bożego Narodzenia, w sobotę 26 grudnia 2026 roku, w szałasie Gorczańskiego Oddziału Związku Podhalan na placu targowym w Rabce-Zdroju po raz kolejny zagości „Żywa Szopka”. Wydarzenie, które odbędzie się w godzinach od 10.00 do 15.00, będzie okazją do rodzinnego spędzenia świątecznego czasu, wspólnego kolędowania oraz kultywowania bożonarodzeniowych i regionalnych tradycji. Głów"
+    },
+    {
+      "id": "auto-3",
       "title": "Sylwester w Rabce-Zdroju - powitaj Nowy Rok razem z nami!",
       "category": "samorzad",
       "start": "2026-12-31",
@@ -47,7 +36,7 @@
       "desc": "Rabka-Zdrój zaprasza mieszkańców i gości na wyjątkowe powitanie Nowego Roku w niepowtarzalnej, radosnej atmosferze uzdrowiska. Burmistrz Rabki-Zdroju Leszek Świder serdecznie zachęca do wspólnej sylwestrowej zabawy, która odbędzie się 31 grudnia 2026 roku w Amfiteatrze Miejskim. Start imprezy: godz. 23:00 Na uczestników czeka: Zabawa z DJ-em, który rozgrzeje parkiet przebojami lat 70. i 80. XX wie"
     },
     {
-      "id": "auto-5",
+      "id": "auto-4",
       "title": "Orszak Trzech Króli 2027 w Rabce-Zdroju pod hasłem „Pokój na ziemi”",
       "category": "samorzad",
       "start": "2027-01-06",
@@ -58,7 +47,7 @@
       "desc": "Już 6 stycznia 2027 roku ulicami Rabki-Zdroju po raz kolejny przejdzie barwny Orszak Trzech Króli. Wydarzenie, organizowane w uroczystość Objawienia Pańskiego, będzie okazją do wspólnego świętowania, kolędowania oraz kultywowania bożonarodzeniowych tradycji. Tegorocznemu orszakowi towarzyszyć będzie hasło „Pokój na ziemi”. Parafia św. Teresy od Dzieciątka Jezus, Burmistrz Rabki-Zdroju, Centrum Kul"
     },
     {
-      "id": "auto-6",
+      "id": "auto-5",
       "title": "Seniorzy z całej Polski ponownie spotkają się w Rabce-Zdroju. XIV Ogólnopolska Zimowa Senioriada na Podhalu",
       "category": "sport",
       "start": "2027-03-02",

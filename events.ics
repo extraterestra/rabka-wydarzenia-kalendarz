@@ -7,40 +7,7 @@ X-WR-CALNAME:Kalendarz Wydarzeń — Rabka-Zdrój
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
 UID:auto-1@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:SEN O JEROZOLIMIE E.E. Schmitta w cyklu  MIĘDZY SŁOWAMI - RABKA
-DESCRIPTION:Data: 2026-12-15 | FUNDACJA KINEMATOGRAF serdecznie zaprasza 
- na spotkanie czytelnicze w cyklu MIĘDZY SŁOWAMI – RABKA\, które odbędzie
-  się we wtorek\, 15 GRUDNIA 2026 o godz. 17.30 \, w księgarni MIĘDZY SŁO
- WAMI\, ul. Orkana 37 w Rabce. W atmosferze nadchodzących świąt porozmawi
- amy o książce Erica Emmanuela Schmitta „Sen o Jerozolimie”. Po co jechać
-  do Jerozolimy? Dopiero podróż daje odpowiedź. To niezwykle osobisty i r
- ef | Źródło: https://rabka.pl/kalendarz-wydarzen/
-URL:https://rabka.pl/kalendarz-wydarzen/
-CATEGORIES:Historia i tradycja
-END:VEVENT
-BEGIN:VEVENT
-UID:auto-2@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Wierzenia i zwyczaje Bożego Narodzenia - spotkanie z tradycją i k
- ulturą
-DESCRIPTION:Data: 2026-12-16 | Jak dawniej obchodzono Boże Narodzenie? Ja
- kie wierzenia\, obrzędy i zwyczaje towarzyszyły temu wyjątkowemu czasowi
- ? O ich znaczeniu i bogactwie opowie nasz gość - dr Dorota Majerczyk\, e
- tnografka i badaczka kultury ludowej\, od lat zaangażowana w ochronę i p
- opularyzację dziedzictwa regionalnego. Jest założycielką Stowarzyszenia 
- Miłośników Kultury Ludowej w Chabówce oraz twórczynią zespołu regionalne
- g | Źródło: https://rabka.pl/kalendarz-wydarzen/
-URL:https://rabka.pl/kalendarz-wydarzen/
-CATEGORIES:Historia i tradycja
-END:VEVENT
-BEGIN:VEVENT
-UID:auto-3@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:XL Sesja Rady Miejskiej w Rabce-Zdroju
@@ -55,8 +22,25 @@ URL:https://rabka.pl/kalendarz-wydarzen/
 CATEGORIES:Samorząd
 END:VEVENT
 BEGIN:VEVENT
-UID:auto-4@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+UID:auto-2@rabka-wydarzenia-kalendarz
+DTSTAMP:20261221T134536Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Żywa Szopka w Rabce-Zdroju. Świąteczne spotkanie i wspólne kolędo
+ wanie
+DESCRIPTION:Data: 2026-12-26 | W drugi dzień świąt Bożego Narodzenia\, w 
+ sobotę 26 grudnia 2026 roku\, w szałasie Gorczańskiego Oddziału Związku 
+ Podhalan na placu targowym w Rabce-Zdroju po raz kolejny zagości „Żywa S
+ zopka”. Wydarzenie\, które odbędzie się w godzinach od 10.00 do 15.00\, 
+ będzie okazją do rodzinnego spędzenia świątecznego czasu\, wspólnego kol
+ ędowania oraz kultywowania bożonarodzeniowych i regionalnych tradycji. G
+ łów | Źródło: https://rabka.pl/kalendarz-wydarzen/
+URL:https://rabka.pl/kalendarz-wydarzen/
+CATEGORIES:Historia i tradycja
+END:VEVENT
+BEGIN:VEVENT
+UID:auto-3@rabka-wydarzenia-kalendarz
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Sylwester w Rabce-Zdroju - powitaj Nowy Rok razem z nami!
@@ -71,8 +55,8 @@ URL:https://rabka.pl/kalendarz-wydarzen/
 CATEGORIES:Samorząd
 END:VEVENT
 BEGIN:VEVENT
-UID:auto-5@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+UID:auto-4@rabka-wydarzenia-kalendarz
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Orszak Trzech Króli 2027 w Rabce-Zdroju pod hasłem „Pokój na ziem
@@ -88,8 +72,8 @@ URL:https://rabka.pl/kalendarz-wydarzen/
 CATEGORIES:Samorząd
 END:VEVENT
 BEGIN:VEVENT
-UID:auto-6@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+UID:auto-5@rabka-wydarzenia-kalendarz
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Seniorzy z całej Polski ponownie spotkają się w Rabce-Zdroju. XIV
@@ -106,7 +90,7 @@ CATEGORIES:Sport
 END:VEVENT
 BEGIN:VEVENT
 UID:cksip-blog-1@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Niedzielne przedpołudnie
@@ -122,7 +106,7 @@ CATEGORIES:Samorząd
 END:VEVENT
 BEGIN:VEVENT
 UID:cksip-blog-2@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Jak przez dziesięciolecia zmieniły się rabczańskie wille\, Park Z
@@ -139,7 +123,7 @@ CATEGORIES:Dzieci i rodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:cksip-blog-3@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Rabczański Amfiteatr w niedzielny wieczór wypełnił się śmiechem.
@@ -155,7 +139,7 @@ CATEGORIES:Rozrywka
 END:VEVENT
 BEGIN:VEVENT
 UID:rabcio-1006298@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Alicja w Krainie Czarów
@@ -169,7 +153,7 @@ CATEGORIES:Kultura
 END:VEVENT
 BEGIN:VEVENT
 UID:rabcio-1006299@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Pinokio
@@ -182,7 +166,7 @@ CATEGORIES:Dzieci i rodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:rabcio-1006301@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Trzy świnki
@@ -194,8 +178,22 @@ URL:https://www.bilety24.pl/teatr/1568-trzy-swinki-128466?id=1006301
 CATEGORIES:Kultura
 END:VEVENT
 BEGIN:VEVENT
+UID:rabcio-1037749@rabka-wydarzenia-kalendarz
+DTSTAMP:20261221T134536Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Cnota\, miłość i inne kłopoty
+LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
+DESCRIPTION:Data: 2027-01-08 | Godzina: 17:00 | Spektakl Teatru Lalek Rab
+ cio. | Źródło: https://www.bilety24.pl/teatr/1568-cnota-milosc-i-inne-kl
+ opoty-173018?id=1037749
+URL:https://www.bilety24.pl/teatr/1568-cnota-milosc-i-inne-klopoty-173018
+ ?id=1037749
+CATEGORIES:Kultura
+END:VEVENT
+BEGIN:VEVENT
 UID:rabcio-1035833@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Alicja w Krainie Czarów - spektakl z audiodeskrypcją
@@ -209,7 +207,7 @@ CATEGORIES:Dzieci i rodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:rabcio-1035834@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Alicja w Krainie Czarów
@@ -223,7 +221,7 @@ CATEGORIES:Kultura
 END:VEVENT
 BEGIN:VEVENT
 UID:rabcio-1035836@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Będzie śnieg
@@ -236,7 +234,7 @@ CATEGORIES:Kultura
 END:VEVENT
 BEGIN:VEVENT
 UID:rabcio-1035837@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Będzie śnieg
@@ -248,21 +246,8 @@ URL:https://www.bilety24.pl/teatr/1568-bedzie-snieg-138558?id=1035837
 CATEGORIES:Kultura
 END:VEVENT
 BEGIN:VEVENT
-UID:rabcio-1035838@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:Trzy świnki
-LOCATION:Teatr Lalek Rabcio\, ul. Orkana 3c\, Rabka-Zdrój
-DESCRIPTION:Data: 2027-01-19 | Godzina: 10:00 | Spektakl Teatru Lalek Rab
- cio. | Źródło: https://www.bilety24.pl/teatr/1568-trzy-swinki-128466?id=
- 1035838
-URL:https://www.bilety24.pl/teatr/1568-trzy-swinki-128466?id=1035838
-CATEGORIES:Kultura
-END:VEVENT
-BEGIN:VEVENT
 UID:manual-1@rabka-wydarzenia-kalendarz
-DTSTAMP:20261214T234850Z
+DTSTAMP:20261221T134536Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:Przykładowe wydarzenie Fundacji (usuń lub edytuj)
